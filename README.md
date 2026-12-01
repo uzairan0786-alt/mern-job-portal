@@ -34,7 +34,9 @@ A responsive Job Portal web application built using the MERN stack.
 
 ## Project Preview
 
-Screenshots coming soon.
+## Project Preview
+
+![Job Portal Home Page](home.png)
 
 ## Developer
 
