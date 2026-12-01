@@ -18,14 +18,17 @@ A responsive Job Portal web application built using the MERN stack.
 ## Technologies Used
 
 ### Frontend
+
 - React.js
 - JavaScript
 - HTML5
 - CSS3
 - React Router
 - Fetch API
+- Vite
 
 ### Backend
+
 - Node.js
 - Express.js
 - MongoDB
@@ -35,19 +38,63 @@ A responsive Job Portal web application built using the MERN stack.
 ## Project Preview
 
 ### Home Page
-![Home Page](screenshots/home.png)
+
+
 
 ### Find Jobs Page
-![Find Jobs Page](screenshots/jobs.png)
+
+
 
 ### Login Page
-![Login Page](screenshots/login.png)
+
+
+
+
 
 ### Signup Page
-![Signup Page](screenshots/signup.png)
+
+
+
+## Installation & Running Instructions
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/uzairan0786-alt/mern-job-portal.git
+cd mern-job-portal
+```
+
+### 2. Start Frontend
+
+```bash
+cd project
+npm install
+npm run dev
+```
+
+### 3. Start Backend
+
+Open another terminal:
+
+```bash
+cd project/backend
+npm install
+npm run dev
+```
+
+Configure your backend `.env` file with the required MongoDB connection details before starting the server.
+
+## Documentation
+
+- [Frontend Documentation](project/README.md)
+- [Backend Documentation](project/backend/README.md)
+
+## Live Demo
+
+Coming Soon...
 
 ## Developer
 
-Mohd Uzair
+**Mohd Uzair**
 
-GitHub: https://github.com/uzairan0786-alt
+GitHub: [Mohd Uzair](https://github.com/uzairan0786-alt)
