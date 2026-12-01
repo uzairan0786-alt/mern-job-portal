@@ -101,3 +101,40 @@ Coming Soon...
 **Mohd Uzair**
 
 GitHub: [Mohd Uzair](https://github.com/uzairan0786-alt)
+## Installation & Running Instructions
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/uzairan0786-alt/mern-job-portal.git
+cd mern-job-portal
+```
+
+### 2. Run the Backend
+
+```bash
+cd project/backend
+npm install
+npm run dev
+```
+
+Backend runs on port 5000.
+
+### 3. Run the Frontend
+
+Open a new terminal:
+
+```bash
+cd project
+npm install
+npm run dev
+```
+
+Frontend runs on the Vite development server (usually http://localhost:5173).
+
+### 4. Environment Variables
+
+Create a `.env` file inside the backend folder and configure your MongoDB connection string and other required environment variables.
+
+**Note:** Never upload your actual `.env` file or database credentials to GitHub.
+
