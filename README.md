@@ -40,6 +40,12 @@ A responsive Job Portal web application built using the MERN stack.
 ### Find Jobs Page
 ![Find Jobs Page](screenshots/jobs.png)
 
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Signup Page
+![Signup Page](screenshots/signup.png)
+
 ## Developer
 
 Mohd Uzair
