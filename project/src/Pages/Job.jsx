@@ -17,7 +17,7 @@ const [editJob, setEditJob] = useState(null);
 
   const fetchJobs = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/jobs");
+      const response = await fetch("https://mern-job-portal-backend-1ita.onrender.com/api/jobs");
 
       const data = await response.json();
 
@@ -44,7 +44,7 @@ const handleDelete = async (id) => {
   if (!confirmDelete) return;
 
   try {
-    const response = await fetch(`http://localhost:5000/api/jobs/${id}`, {
+    const response = await fetch(`https://mern-job-portal-backend-1ita.onrender.com/api/jobs/${id}`, {
       method: "DELETE",
     });
 
@@ -71,7 +71,7 @@ const handleEdit = (job) => {
 const handleUpdate = async (id, jobData) => {
 
   try {
-    const response = await fetch(`http://localhost:5000/api/jobs/${id}`, {
+    const response = await fetch(`https://mern-job-portal-backend-1ita.onrender.com/api/jobs/${id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json"
