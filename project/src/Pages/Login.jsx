@@ -38,7 +38,7 @@ const Login = () => {
   return (
     <>
     <div className='loginform'>
-     <form noValidate>
+     <form onSubmit={validation} noValidate>
       {
         errors.length >0 &&errors.map((err)=>
           <p style={{backgroundColor:"red",color:"white"}}>{err}</p>

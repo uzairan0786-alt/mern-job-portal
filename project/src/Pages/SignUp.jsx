@@ -28,7 +28,7 @@ const SignUp = () => {
 
   function validateData(e) {
     e.preventDefault();
-    const { name, email, password, cpassword } = Formdata;
+    const { name, email, password, cpassword } = data;
 
     if (name.length <= 3) {
       error.push("USername must be 4 characters");
@@ -70,7 +70,7 @@ const SignUp = () => {
                 <p style={{textAlign:"center",marginTop:"10px"
                 }}>Join us and find your dream job</p>
 
-                <form noValidate>
+                <form onSubmit={validateData} noValidate>
                     {
                         errors.length >0 && errors.map((err)=> <p style={{backgroundColor:"red" ,color:"white"}}>{err}</p>)
                     }
